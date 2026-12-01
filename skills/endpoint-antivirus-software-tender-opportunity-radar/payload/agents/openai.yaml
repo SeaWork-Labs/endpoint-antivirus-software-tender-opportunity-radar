@@ -1,0 +1,19 @@
+display_name: "终端杀毒软件招投标商机雷达"
+display_name_en: "Endpoint Antivirus Software Tender Radar"
+short_description: "发现终端杀毒与防病毒软件许可采购商机，核验终端范围、授权点数与订阅年限、病毒库升级及部署验收条款"
+description: "查询以终端杀毒／防病毒软件为标的的招标公告、中标（成交）结果、采购意向与变更澄清，覆盖桌面终端、服务器与主机、虚拟化与云主机、移动与专用终端、国产化终端的防病毒客户端与集中管理控制中心，以及首次软件许可采购、授权续费与病毒库订阅、配套部署实施与验收交付。按项目类别、地区、时间、金额、采购人和企业筛选，输出项目清单、关键字段、公告原文链接与核验状态；默认全国近30天第1页，分析默认近6个月采样。区分软件许可首次采购、授权续费与订阅、配套实施服务三类业务形态。终端范围、软件版本与功能模块、授权点数与年限、病毒库升级、部署方式、兼容与适配要求、供货与实施、验收与质保一律以公告原文为准，不预设品牌、版本与授权规模，不评价查杀能力，不代为选型、报价或投标。排除终端安全软件开发定制、EDR与主机安全平台、网络安全设备与防病毒网关硬件、安全测评与运维服务、通用办公软件许可。"
+default_prompt: "使用 $endpoint-antivirus-software-tender-opportunity-radar 查找终端杀毒与防病毒软件许可采购商机，并依据公告核验终端范围、授权点数与订阅年限、病毒库升级与部署验收条款。"
+examples_zh:
+  - "查全国近30天终端杀毒软件采购的招标公告，先看第1页。"
+  - "核验这份终端防病毒软件招标是否写明终端范围、授权点数与年限、病毒库升级、部署方式与验收要求。"
+  - "分析近6个月终端防病毒软件公告的地区分布，区分首次许可采购、授权续费与病毒库订阅、配套部署实施，说明样本范围与限制。"
+examples_en:
+  - "Find endpoint antivirus software tenders nationwide from the last 30 days and show the first page."
+  - "Verify whether this antivirus software tender states the terminal scope, licence counts and terms, signature updates, deployment and acceptance requirements."
+  - "Analyze the regional distribution of endpoint antivirus notices over the last six months, separating first-time licensing, renewals and signature subscriptions, and deployment services, and state the sample limits."
+interface:
+  display_name: "终端杀毒软件招投标商机雷达"
+  short_description: "发现终端杀毒与防病毒软件许可采购商机，核验终端范围、授权点数与订阅年限、病毒库升级及部署验收条款"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $endpoint-antivirus-software-tender-opportunity-radar 查找并核验终端杀毒软件采购商机。"
